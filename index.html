@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Estética Premium | Harmonização e Tratamentos em São Paulo</title>
+    <meta name="description" content="Clínica de estética avançada em São Paulo. Especialista em Botox, Harmonização Facial e Laser. Tecnologia de ponta e resultados naturais. Agende sua avaliação.">
+    <meta name="keywords" content="estética, botox, limpeza de pele, harmonização facial, dermatologia, são paulo, clínica de estética">
+    <meta name="author" content="Estética Premium">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="business.business">
+    <meta property="og:title" content="Estética Premium - Realce sua Beleza Natural">
+    <meta property="og:description" content="Descubra a melhor versão de si mesma com tratamentos seguros e personalizados.">
+    <meta property="og:url" content="https://suaclinica.com.br">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "Estética Premium",
+      "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "@id": "https://suaclinica.com.br",
+      "url": "https://suaclinica.com.br",
+      "telephone": "+5511999999999",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Paulista, 1000",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "postalCode": "01310-100",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -23.561684,
+        "longitude": -46.655981
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Lato', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        rose: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            300: '#fda4af',
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            700: '#be123c',
+                            800: '#9f1239',
+                            900: '#881337',
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#f3e5ab'
+                        }
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Ajustes finos de CSS */
+        .gradient-text {
+            background: linear-gradient(to right, #be185d, #fb7185);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px -5px rgba(225, 29, 72, 0.15);
+        }
+        /* Melhoria de scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fff1f2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #fb7185;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #e11d48;
+        }
+    </style>
+</head>
+
+<body class="bg-rose-50/50 text-gray-700 overflow-x-hidden antialiased">
+
+    <nav class="bg-white/95 backdrop-blur-md shadow-sm fixed w-full z-50 transition-all duration-300 border-b border-rose-100" aria-label="Menu Principal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer group" onclick="window.scrollTo(0,0)">
+                    <i data-lucide="sparkles" class="h-8 w-8 text-rose-500 mr-2 group-hover:rotate-12 transition-transform"></i>
+                    <span class="font-serif text-2xl font-bold text-gray-800 tracking-tight">Estética<span class="text-rose-500">Premium</span></span>
+                </div>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#beneficios" class="text-gray-600 hover:text-rose-600 font-medium transition-colors text-sm uppercase tracking-wide">Diferenciais</a>
+                    <a href="#servicos" class="text-gray-600 hover:text-rose-600 font-medium transition-colors text-sm uppercase tracking-wide">Tratamentos</a>
+                    <a href="#depoimentos" class="text-gray-600 hover:text-rose-600 font-medium transition-colors text-sm uppercase tracking-wide">Resultados</a>
+                    <a href="https://wa.me/5511999999999" target="_blank"
+                        class="bg-rose-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-rose-700 transition-all transform hover:scale-105 shadow-lg shadow-rose-200 flex items-center gap-2">
+                        <i data-lucide="calendar-check" class="w-4 h-4"></i> Agendar Agora
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-rose-500 focus:outline-none p-2" aria-label="Abrir menu">
+                        <i data-lucide="menu" class="h-8 w-8"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#beneficios" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-rose-600 hover:bg-rose-50 rounded-lg">Diferenciais</a>
+                <a href="#servicos" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-rose-600 hover:bg-rose-50 rounded-lg">Tratamentos</a>
+                <a href="#depoimentos" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-rose-600 hover:bg-rose-50 rounded-lg">Resultados</a>
+                <a href="https://wa.me/5511999999999" class="block mt-4 px-3 py-4 bg-rose-600 text-white text-center rounded-lg font-bold shadow-md">Agendar pelo WhatsApp</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-28 pb-16 lg:pt-40 lg:pb-32 overflow-hidden bg-gradient-to-b from-white via-rose-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                
+                <div class="animate-fade-in-up z-10 relative">
+                    <div class="inline-flex items-center gap-2 bg-white border border-rose-200 text-rose-600 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide mb-8 shadow-sm">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
+                        </span>
+                        AGENDA ABERTA PARA NOVEMBRO
+                    </div>
+
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-gray-900 leading-[1.15] mb-6">
+                        Sinta-se mais jovem sem perder a <span class="gradient-text">sua essência</span>.
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed max-w-lg">
+                        Protocolos exclusivos que unem tecnologia e naturalidade. Não mudamos quem você é, apenas realçamos o que você tem de melhor.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 mb-10">
+                        <a href="https://wa.me/5511999999999" target="_blank"
+                            class="bg-rose-600 hover:bg-rose-700 text-white px-8 py-4 rounded-full font-bold text-lg shadow-xl shadow-rose-300/50 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2 group">
+                            <i data-lucide="message-circle" class="w-5 h-5 group-hover:animate-pulse"></i> Agendar Avaliação Gratuita
+                        </a>
+                        <a href="#servicos"
+                            class="bg-white border-2 border-rose-100 text-rose-600 hover:bg-rose-50 hover:border-rose-200 px-8 py-4 rounded-full font-bold text-lg transition-all flex items-center justify-center">
+                            Ver Procedimentos
+                        </a>
+                    </div>
+
+                    <div class="flex items-center gap-4 text-sm text-gray-500 border-t border-rose-100 pt-6">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" width="40" height="40" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100&h=100" alt="Cliente 1">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" width="40" height="40" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100&h=100" alt="Cliente 2">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" width="40" height="40" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100&h=100" alt="Cliente 3">
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-800">4.9/5 estrelas</p>
+                            <p class="text-xs text-rose-500 font-medium">+500 clientes satisfeitas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative lg:h-[650px] w-full rounded-[2.5rem] overflow-hidden shadow-2xl animate-fade-in-up" style="animation-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Tratamento Facial Natural em Clínica de Estética"
+                        width="800" height="650"
+                        class="object-cover w-full h-full hover:scale-105 transition-transform duration-[2s] ease-out">
+                    
+                    <div class="absolute bottom-8 left-8 bg-white/95 backdrop-blur p-4 rounded-2xl shadow-xl max-w-xs border border-white/50">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-green-100 p-2.5 rounded-full text-green-600">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-800 text-sm">Biomédicos Certificados</p>
+                                <p class="text-xs text-gray-500">Procedimentos com segurança</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute top-20 right-0 w-72 h-72 bg-rose-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob pointer-events-none"></div>
+        <div class="absolute bottom-20 left-0 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob pointer-events-none" style="animation-delay: 2s"></div>
+    </section>
+
+    <section id="beneficios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-4">
+                    Não é apenas estética, é <span class="text-rose-600">autoestima</span>
+                </h2>
+                <p class="text-gray-500 text-lg">Entenda por que somos a clínica mais recomendada da região.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-8 rounded-2xl border border-transparent hover:border-rose-100 hover:bg-rose-50/50 transition-all duration-300 group">
+                    <div class="w-16 h-16 mx-auto bg-rose-100 text-rose-600 rounded-2xl rotate-3 group-hover:rotate-6 flex items-center justify-center mb-6 transition-transform shadow-sm">
+                        <i data-lucide="award" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800">Especialistas Sêniores</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Nada de estagiários. Você será atendida por biomédicas com pós-graduação e certificação internacional.</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl border border-transparent hover:border-rose-100 hover:bg-rose-50/50 transition-all duration-300 group">
+                    <div class="w-16 h-16 mx-auto bg-rose-100 text-rose-600 rounded-2xl rotate-3 group-hover:rotate-6 flex items-center justify-center mb-6 transition-transform shadow-sm">
+                        <i data-lucide="zap" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800">Tecnologia FDA</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Utilizamos os mesmos equipamentos das melhores clínicas de Hollywood. Resultados rápidos e seguros.</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl border border-transparent hover:border-rose-100 hover:bg-rose-50/50 transition-all duration-300 group">
+                    <div class="w-16 h-16 mx-auto bg-rose-100 text-rose-600 rounded-2xl rotate-3 group-hover:rotate-6 flex items-center justify-center mb-6 transition-transform shadow-sm">
+                        <i data-lucide="sparkles" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800">Naturalidade</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Diga adeus ao "efeito boneca". Nossos protocolos focam em harmonizar seus traços naturais.</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl border border-transparent hover:border-rose-100 hover:bg-rose-50/50 transition-all duration-300 group">
+                    <div class="w-16 h-16 mx-auto bg-rose-100 text-rose-600 rounded-2xl rotate-3 group-hover:rotate-6 flex items-center justify-center mb-6 transition-transform shadow-sm">
+                        <i data-lucide="heart-handshake" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800">Pós-Atendimento VIP</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Nosso cuidado não acaba na porta. Acompanhamos sua evolução dia a dia pelo WhatsApp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 bg-rose-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-rose-600 font-bold tracking-widest uppercase text-xs bg-rose-100 px-3 py-1 rounded-full">Menu de Tratamentos</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mt-4">Soluções Completas para sua Pele</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-rose-100/50 h-full flex flex-col">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=400"
+                            alt="Limpeza de Pele Profunda"
+                            loading="lazy"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-xl mb-2 text-gray-800">Limpeza de Pele Premium</h3>
+                        <p class="text-sm text-gray-500 mb-6 flex-grow">Protocolo exclusivo com peeling de diamante e hidratação profunda. Remove cravos sem dor.</p>
+                        <a href="https://wa.me/5511999999999?text=Quero%20saber%20sobre%20Limpeza%20de%20Pele" target="_blank"
+                            class="w-full block text-center border border-rose-200 text-rose-600 py-2 rounded-lg font-bold text-sm hover:bg-rose-600 hover:text-white transition-colors">
+                            Agendar Sessão
+                        </a>
+                    </div>
+                </article>
+
+                <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-rose-100/50 h-full flex flex-col">
+                    <div class="h-56 overflow-hidden relative">
+                        <div class="absolute top-3 right-3 bg-rose-500 text-white text-xs font-bold px-2 py-1 rounded shadow-md z-10">Mais Procurado</div>
+                        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=400"
+                            alt="Aplicação de Botox Preventivo"
+                            loading="lazy"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-xl mb-2 text-gray-800">Botox & Preventivo</h3>
+                        <p class="text-sm text-gray-500 mb-6 flex-grow">Suavize linhas de expressão na testa e olhos mantendo sua expressão natural.</p>
+                        <a href="https://wa.me/5511999999999?text=Quero%20saber%20sobre%20Botox" target="_blank"
+                            class="w-full block text-center border border-rose-200 text-rose-600 py-2 rounded-lg font-bold text-sm hover:bg-rose-600 hover:text-white transition-colors">
+                            Orçamento Rápido
+                        </a>
+                    </div>
+                </article>
+
+                <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-rose-100/50 h-full flex flex-col">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&q=80&w=400"
+                            alt="Skinbooster Hidratação"
+                            loading="lazy"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-xl mb-2 text-gray-800">Bioestimuladores</h3>
+                        <p class="text-sm text-gray-500 mb-6 flex-grow">Recupere o colágeno perdido e a firmeza da pele. O segredo da pele "Glow".</p>
+                        <a href="https://wa.me/5511999999999?text=Quero%20saber%20sobre%20Bioestimuladores" target="_blank"
+                            class="w-full block text-center border border-rose-200 text-rose-600 py-2 rounded-lg font-bold text-sm hover:bg-rose-600 hover:text-white transition-colors">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </article>
+
+                <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-rose-100/50 h-full flex flex-col">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&q=80&w=400"
+                            alt="Depilação a Laser"
+                            loading="lazy"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="font-bold text-xl mb-2 text-gray-800">Lavieen & Laser</h3>
+                        <p class="text-sm text-gray-500 mb-6 flex-grow">Tecnologia BB Laser para manchas, poros dilatados e textura de porcelana.</p>
+                        <a href="https://wa.me/5511999999999?text=Quero%20saber%20sobre%20Laser" target="_blank"
+                            class="w-full block text-center border border-rose-200 text-rose-600 py-2 rounded-lg font-bold text-sm hover:bg-rose-600 hover:text-white transition-colors">
+                            Verificar Datas
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-[0.03] pointer-events-none">
+            <svg width="100%" height="100%">
+                <pattern id="pattern-circles" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1" class="text-gray-900" fill="currentColor"></circle>
+                </pattern>
+                <rect width="100%" height="100%" fill="url(#pattern-circles)"></rect>
+            </svg>
+        </div>
+
+        <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
+            <div class="mb-12">
+                <i data-lucide="quote" class="w-12 h-12 text-rose-200 mx-auto mb-6"></i>
+                <h2 class="text-2xl md:text-4xl font-serif italic text-gray-800 leading-snug">
+                    “Já passei por várias clínicas, mas nunca fui tão bem atendida. Elas explicam cada detalhe e não tentam empurrar procedimentos desnecessários. Virei fã!”
+                </h2>
+            </div>
+            
+            <div class="flex flex-col items-center justify-center gap-3">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150"
+                    alt="Foto de Larissa R." 
+                    loading="lazy"
+                    class="w-20 h-20 rounded-full object-cover border-4 border-rose-50 shadow-lg">
+                <div class="text-center">
+                    <p class="font-bold text-gray-900 text-lg">Larissa Rodrigues</p>
+                    <p class="text-rose-500 text-sm font-medium">Realizou Botox e Bioestimulador</p>
+                </div>
+                <div class="flex text-yellow-400 mt-2">
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gradient-to-br from-rose-600 to-rose-700 text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        
+        <div class="absolute -top-20 -right-20 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-20 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl"></div>
+
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Comece sua transformação hoje</h2>
+            <p class="text-xl text-rose-100 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Não deixe sua autoestima para depois. Agende uma avaliação gratuita e receba um plano de tratamento personalizado.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/5511999999999" target="_blank"
+                    class="bg-white text-rose-600 hover:bg-rose-50 px-10 py-5 rounded-full font-bold text-lg shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                    <i data-lucide="message-circle" class="w-6 h-6"></i> Quero Agendar Agora
+                </a>
+            </div>
+            <p class="mt-8 text-sm text-rose-200 font-medium">
+                <i data-lucide="check" class="inline w-4 h-4 mr-1"></i> Avaliação sem compromisso
+                <span class="mx-2">•</span>
+                <i data-lucide="check" class="inline w-4 h-4 mr-1"></i> Estacionamento Cortesia
+            </p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <i data-lucide="sparkles" class="h-6 w-6 text-rose-500 mr-2"></i>
+                        <span class="font-serif text-2xl font-bold">EstéticaPremium</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Sua clínica de confiança em São Paulo. Unimos ciência, tecnologia e arte para revelar sua melhor versão.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-rose-500 transition-colors"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-rose-500 transition-colors"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-rose-500">Links Rápidos</h4>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li><a href="#beneficios" class="hover:text-white transition-colors">Nossos Diferenciais</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Tratamentos Faciais</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Tratamentos Corporais</a></li>
+                        <li><a href="#depoimentos" class="hover:text-white transition-colors">Antes e Depois</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-rose-500">Contato</h4>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-rose-500 mt-0.5 flex-shrink-0"></i>
+                            <span>Av. Paulista, 1000 - Bela Vista<br>São Paulo - SP, 01310-100</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-5 h-5 text-rose-500 flex-shrink-0"></i>
+                            <span>(11) 99999-9999</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-5 h-5 text-rose-500 flex-shrink-0"></i>
+                            <span>contato@esteticapremium.com.br</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-rose-500">Horário de Funcionamento</h4>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li class="flex justify-between"><span>Segunda - Sexta</span> <span>09h - 20h</span></li>
+                        <li class="flex justify-between"><span>Sábado</span> <span>09h - 16h</span></li>
+                        <li class="flex justify-between text-gray-600"><span>Domingo</span> <span>Fechado</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-500 text-sm">
+                    &copy; 2025 Estética Premium. Todos os direitos reservados. 
+                    <a href="#" class="text-gray-400 hover:text-rose-500 ml-2">Política de Privacidade</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511999999999" target="_blank" aria-label="Falar no WhatsApp"
+        class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:bg-[#20bd5a] transition-all transform hover:scale-110 group">
+        <span class="absolute top-0 right-0 -mt-1 -mr-1 flex h-3 w-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-200 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+        </span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-message-circle">
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+        </svg>
+    </a>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        // Inicializa ícones
+        lucide.createIcons();
+
+        // Menu Mobile com lógica de aria-expanded para acessibilidade
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        let isMenuOpen = false;
+
+        btn.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            menu.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', isMenuOpen);
+        });
+
+        // Fecha menu ao clicar
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                isMenuOpen = false;
+                btn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Sticky Navbar com Sombra ao Rolar
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-md', 'bg-white/95');
+                nav.classList.remove('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-md', 'bg-white/95');
+                nav.classList.add('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
